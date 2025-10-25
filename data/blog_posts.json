@@ -1,0 +1,15 @@
+[
+    {
+        "id": 1,
+        "author": "bla",
+        "title": "Bla",
+        "content": " bla",
+        "likes": 22
+    },
+    {
+        "id": 2,
+        "author": "Luke Rennebach",
+        "title": "Ich bin doch schlau oder?",
+        "content": "Lukas und die zwei widerspenstigen Knöpfe\r\n\r\nEs war einmal ein junger Tüftler namens Lukas, der in einem hell erleuchteten Turm voller Bücher und blinkender Bildschirme saß. Er hatte eine große Aufgabe:\r\nEr wollte eine magische Schreibmaschine bauen, mit der Menschen auf der ganzen Welt ihre Geschichten teilen konnten.\r\n\r\n„Ich nenne sie Masterblog“, sagte Lukas stolz.\r\nSie sollte ganz einfach funktionieren: Man schrieb eine Geschichte, klickte auf Hinzufügen, und schon erschien sie auf der Seite!\r\nMan konnte sie sogar Liken oder Löschen – mit einem Knopfdruck!\r\n\r\nAber dann geschah etwas Seltsames.\r\nZwei seiner Knöpfe, Update und Delete, benahmen sich wie zwei störrische Katzen.\r\nSie wollten einfach nicht nebeneinander sitzen.\r\nEgal, wie oft Lukas an ihnen herumdrehte, sie rutschten, hüpften, klebten an den Rändern fest oder schwebten schief in der Luft.\r\n\r\n„Das ist doch nicht zu fassen!“, rief Lukas.\r\n„Ich hab euch gleich groß gemacht, gleich breit, gleich hoch! Warum seid ihr trotzdem unterschiedlich?“\r\n\r\nDa erschien aus dem Bildschirm ein kleiner, frecher Codegeist.\r\nEr trug eine Brille aus Nullen und Einsen und sagte:\r\n„Du suchst an der falschen Stelle! Die Knöpfe sind gar nicht das Problem – sie stehen einfach im falschen Raum.“\r\n\r\nLukas runzelte die Stirn.\r\n„Im falschen Raum?“\r\n\r\nDer Geist nickte.\r\n„Deine magische Maschine sucht ihre Vorlagen an einem anderen Ort. Die echten Knöpfe sitzen in einem anderen Turmzimmer! Du musst herausfinden, in welchem.“\r\n\r\nAlso öffnete Lukas seine Konsolen-Karte, auf der geheimnisvolle Pfade leuchteten:\r\nTemplate search path: /Users/Lukas/masterblog/masterblog/templates\r\n\r\nEr folgte dem Pfad, Schritt für Schritt, bis er endlich das richtige Zimmer fand.\r\nUnd siehe da – die widerspenstigen Knöpfe saßen tatsächlich in einem anderen Raum, kichernd in einer Ecke.\r\n\r\n„Na wartet!“, sagte Lukas schmunzelnd.\r\nEr stellte sie ordentlich nebeneinander in die rechte untere Ecke des Rahmens, ganz so, wie es sich gehörte.\r\nDann drückte er Speichern, und plötzlich leuchteten die Knöpfe in schönstem Gold und Rot – gleich groß, gleich stark, gleich wichtig.\r\n\r\nDer Codegeist grinste zufrieden.\r\n„Manchmal, Lukas, muss man nicht die Knöpfe ändern, sondern den Ort, an dem man sie sucht.“\r\n\r\nUnd von da an lief der Masterblog perfekt – jeder Knopf an seinem Platz, jede Geschichte gut aufgehoben, und Lukas ein kleines Stückchen weiser.\r\n"
+    }
+]
